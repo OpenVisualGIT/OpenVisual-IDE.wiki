@@ -2,7 +2,8 @@
 
 This documentation is suitable for the development kit.
 
-### Necessary factors : 
+**Necessary factors :**
+ 
 
     - SDK (minimum v0.041)
 
@@ -13,3 +14,8 @@ This documentation is suitable for the development kit.
     - UWP Protocol (on Visual Studio)
 
     - API key (go to openvisual.com)
+***
+### Go to news !
+> Navigation View
+
+> Home & Edition mode 
